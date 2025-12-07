@@ -33,7 +33,7 @@ class YouTubeDownloaderApp(ttk.Window):
         
         title_lbl = ttk.Label(
             header_frame, 
-            text="YouTube Audio Extractor", 
+            text="YouTube Audio Downloader", 
             font=("Helvetica", 20, "bold"),
             bootstyle="primary"
         )
@@ -203,7 +203,7 @@ class YouTubeDownloaderApp(ttk.Window):
             'postprocessors': [{
                 'key': 'FFmpegExtractAudio',
                 'preferredcodec': 'mp3',
-                'preferredquality': '192',
+                'preferredquality': '320',
             }],
             'outtmpl': os.path.join(self.download_folder, '%(title)s.%(ext)s'),
             'progress_hooks': [self.progress_hook],

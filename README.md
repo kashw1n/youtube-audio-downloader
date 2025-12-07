@@ -31,6 +31,10 @@ Download FFmpeg from [ffmpeg.org](https://ffmpeg.org/download.html) and add it t
     ```
 
 2. **Clone the repository** and navigate into it.
+    ```bash
+    git clone https://github.com/kashw1n/youtube-audio-downloader.git
+    cd youtube-audio-downloader
+    ```
 
 3. **Run the app**:
     ```bash
